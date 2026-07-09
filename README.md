@@ -10,6 +10,7 @@ OLX Clone replicates the core experience of a classifieds marketplace app: users
 
 ## ✨ Key Features
 
+<!-- Confirm/adjust based on the actual implementation -->
 - **Create and publish listings** with title, description, price, category, and images
 - **Browse listings** by category with a scrollable feed
 - **Search functionality** to find specific items
@@ -21,8 +22,8 @@ OLX Clone replicates the core experience of a classifieds marketplace app: users
 | Layer | Technology |
 |---|---|
 | Platform | Android (Java) |
-| Backend / Storage | Firebase / local DB |
-| Images | Firebase Storage |
+| Backend / Storage | Firebase |
+| Images | Firebase Storage  |
 
 ## ⚙️ How It Works
 
